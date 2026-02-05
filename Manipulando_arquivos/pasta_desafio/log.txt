@@ -1,0 +1,3 @@
+2026-02-05 13:22:51: CRIAR_CLIENTE com argumentos - ([<PessoaFisica: ('1')>],) 
+2026-02-05 13:23:02: CRIAR_CONTA com argumentos - (1, [<PessoaFisica: ('1')>], [<ContaCorrente: ('0001', '1', 'ne')>]) 
+2026-02-05 13:23:10: DEPOSITAR com argumentos - ([<PessoaFisica: ('1')>],) 
